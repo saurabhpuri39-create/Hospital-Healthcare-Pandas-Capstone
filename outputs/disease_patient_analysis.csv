@@ -1,0 +1,16 @@
+Disease,Total_Diagnoses,Unique_Patients
+COPD,686,642
+Stroke,688,639
+Anemia,690,638
+Asthma,676,637
+Infection,676,636
+Gastritis,690,635
+Migraine,677,631
+Diabetes,673,629
+Heart Failure,670,627
+Kidney Disease,676,627
+Pneumonia,667,621
+Arthritis,656,616
+Thyroid Disorder,634,603
+Hypertension,615,586
+Coronary Artery Disease,626,581
